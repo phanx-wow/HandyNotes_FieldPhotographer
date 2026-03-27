@@ -1,3 +1,13 @@
+### Version 8.0.0.2 (25th Feb 2026)
+
+Updated by Anlin@EU Lightbringer (https://github.com/DazzaButch)  
+Updated code due to bug in Wintergrasp BG 
+
+### Version 8.0.0.1 (16th Feb 2026)
+
+Updated by Anlin@EU Lightbringer (https://github.com/DazzaButch)  
+.toc & Addon.lua updated for Midnight 12.0  
+
 ### Version 8.0.0.0
 
 * Updated for WoW 8.0
